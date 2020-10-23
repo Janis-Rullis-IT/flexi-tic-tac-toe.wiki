@@ -5,9 +5,7 @@
 * Column win.
 * Diagonal win.
 
-## Steps to cover
-
-### Choose board's dimensions
+## Choose the board's dimensions
 
 Accept only integers from 2 to 20.
 * Otherwise, it may complicate or even crash the system to display for example 100000x100000 board.
