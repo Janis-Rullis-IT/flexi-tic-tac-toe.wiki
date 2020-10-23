@@ -14,7 +14,7 @@ Accept only integers from 2 to 20.
 Allow setting game's board dimensions only once - before starting it.
 * Otherwise it would be too much fun when suddenly one player changes again board dimensions.
 
-## Choose the select cell count to win
+## Choose the selected-cell count to win
 
 * Allow setting only once - before starting it.
 * Keep it in the board's dimensions. 
